@@ -30,7 +30,7 @@ opcao = input("Digite uma opção: ")
     
 if opcao == "1" :
         print(f"Digitou opção {opcao}.")
-elif opcao == 2 :
+elif opcao == "2" :
         print(f"Digitou opção {opcao}.")
 elif opcao == "3" :
         print(f"Digitou opção {opcao}.")
